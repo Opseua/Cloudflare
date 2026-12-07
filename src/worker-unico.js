@@ -11,6 +11,7 @@
  * Arquivo ÚNICO: as funções do utilities.js que o servidor usa já estão embutidas abaixo.
  */
 
+
 import { DurableObject } from 'cloudflare:workers';
 // ── UTILITIES (embutido do utilities.js; só o que o servidor usa) ───────────
 let bodyBytesMaxWs = 500 * 1024; // limite do WebSocket (500KB)
